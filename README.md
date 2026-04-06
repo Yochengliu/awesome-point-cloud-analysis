@@ -4,6 +4,7 @@ for anyone who wants to do research about 3D point cloud.
 
 If you find the awesome paper/code/dataset or have some suggestions, please contact hualin.vvv@gmail.com. Thanks for your valuable contribution to the research community :smiley:   
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for point cloud analysis workflow orchestration, automated 3D data management, and multi-agent coordination. MIT licensed.
 ### For more recent papers, please visit [awesome-point-cloud-analysis-2020](https://github.com/NUAAXQ/awesome-point-cloud-analysis-2020)
 
 <h1> 
